@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for spot-frontttt on 2025-02-11T14:58:44Z
+# fly.toml app configuration file generated for subscription-center on 2026-05-03T21:35:21Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'spot-frontttt'
-primary_region = 'fra'
+app = 'subscription-center'
+primary_region = 'ams'
 
 [build]
 
